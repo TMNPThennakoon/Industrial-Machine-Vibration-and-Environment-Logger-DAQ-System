@@ -1,0 +1,44 @@
+{
+  "name": "industrial-vibration-logger",
+  "version": "1.0.0",
+  "description": "Industrial Machine Vibration & Environment Logger with Firebase and Next.js",
+  "author": "T.M.N.P.Thennakoont",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/TMNPThennakoon/Industrial-Machine-Vibration-and-Environment-Logger-DAQ-System.git"
+  },
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint"
+  },
+  "dependencies": {
+    "@serialport/parser-readline": "^13.0.0",
+    "chart.js": "^4.4.0",
+    "csv-stringify": "^6.4.4",
+    "date-fns": "^2.30.0",
+    "firebase": "^10.7.0",
+    "html2canvas": "^1.4.1",
+    "jspdf": "^3.0.3",
+    "next": "^14.0.0",
+    "pdfkit": "^0.13.0",
+    "react": "^18.2.0",
+    "react-chartjs-2": "^5.2.0",
+    "react-dom": "^18.2.0",
+    "serialport": "^13.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.19.24",
+    "@types/react": "^18.3.26",
+    "@types/react-dom": "^18.3.7",
+    "autoprefixer": "^10.4.21",
+    "eslint": "^8.57.1",
+    "eslint-config-next": "^14.2.33",
+    "postcss": "^8.5.6",
+    "tailwindcss": "^3.4.18",
+    "typescript": "^5.9.3"
+  }
+}
